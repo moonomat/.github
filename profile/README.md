@@ -17,3 +17,6 @@ built by AI, refined by you, embedded on any page with two lines of HTML.
   for embedding Moonomat designs in any web page (`npm i @moonomat/viewer-embed`)
 - [**agent-cli-bridge**](https://github.com/moonomat/agent-cli-bridge): connects Moonomat's
   Design agent to Claude Code or Codex running on your machine
+- [**agentic-3d-modeling-bench**](https://github.com/moonomat/agentic-3d-modeling-bench): does it
+  matter what an AI agent writes 3D models in? A benchmark of Blender, the moon CLI and three.js
+  on real objects, with all prompts, code and scores
